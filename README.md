@@ -236,8 +236,8 @@ passing result behind it, which reads exactly like a book that reconciles.
 
 The snapshot itself carries a `sync` block — each consumer path's last stream offset and fill
 timestamp, whether the two views are coherent, how many replays the ledger dropped, and how many
-records were dead-lettered this session. The status bar renders it, along with the age of the
-current mark, so a quiet stream shows as an ageing mark rather than passing for fresh.
+records were dead-lettered this session. The status bar renders it, along with the date and time of
+the latest trade, so a quiet stream shows when it last moved rather than passing for fresh.
 
 A consumer that dies on an unexpected exception is never a silent zombie: readiness reports the
 fatal error, and the process exits so systemd restarts it into a safe replay.
